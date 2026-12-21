@@ -1,7 +1,7 @@
 {
-  "surum": 53,
-  "ad": "8.5.1.7",
+  "surum": 56,
+  "ad": "8.5.1.10",
   "apk": "https://github.com/masaldan-hikmete/masaldan-hikmete/releases/latest/download/MasaldanHikmete.apk",
-  "not": "Sayaç, güncelleme bildirimi ve genel iyileştirmeler.",
+  "not": "Ana sayfada aşağı çekince güncelleme denetlenir. Namazda okunan dört kısa sure eklendi: Mâûn, Kâfirûn, Nasr ve Tebbet Tablet versiyonu eklendi.",
   "kabe": "wGKpHM7cdYs"
 }
